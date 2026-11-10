@@ -1,1 +1,1 @@
-[GPT Notebook](https://github.com/chchaoo/gpt-notebook)
+[Wiki Home](Home) · [GPT Notebook](https://github.com/chchaoo/gpt-notebook)
