@@ -9,7 +9,7 @@
 
 ## Edit a draft
 
-Turn on **Edit mode** at the top of the window. Use the star next to a conversation’s menu or **Edit → Star current chat** to toggle a star. Stars and manual ordering are saved with the archive.
+Turn on **Edit mode** at the top of the window. Use the star next to a conversation’s menu or **Edit → Star current chat** to toggle a star. Stars and manual ordering are saved with the archive. Use **Select starred chats** beside **Invert selection** to add all starred chats to the selection, including chats outside the search results.
 
 Click **Edit** on a message, or the pencil beside a title. The editor offers Markdown and visual modes. Choose **Stage edits**, then use **Save** when ready. Staging alone does not write to your archive. Undo/redo remains available.
 
