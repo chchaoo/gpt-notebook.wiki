@@ -13,3 +13,5 @@
 3. Review the new chats in the current draft, then click **Save** or **Save As**. Use Undo before saving if you want to revert the import.
 
 The app skips identical conversations and keeps different versions that share an ID. The import stops if the same attachment ID has different file contents. [Saving and history](Saving-and-History)
+
+For **Data folder**, enter the output folder name in GPT Notebook, then select its parent location in the browser picker. You can use a nonempty parent such as Desktop.

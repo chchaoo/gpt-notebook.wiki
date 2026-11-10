@@ -37,3 +37,9 @@ Export uses the current draft, including unsaved edits, and does not mark it sav
 Select PDF in the export toolbar and choose the range. Set paper size, margins and orientation. In the browser print window, select **Save as PDF** as the destination, then save. Choose a physical printer for a paper copy.
 
 For separately editable archives, see [Split and merge archives](Split-and-Merge-Archives).
+
+## Name a folder export
+
+Choose **Data folder**, enter **Folder name**, then click **Export**. In the browser picker, select the parent location, such as Desktop. The app creates the named subfolder there and writes the selected chats and attachments. The parent can contain other files. Choose a different name if that folder or file already exists.
+
+All export formats show preparation and generation progress. Packing and file writes show progress when totals are available. PDF/Print shows preparation progress until the system print window takes over.
