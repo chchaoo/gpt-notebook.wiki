@@ -1,5 +1,12 @@
 # Save & history
 
+## Edit mode and archive files
+
+A fresh ChatGPT export opens in Browse mode. Turn on Edit mode to modify chats, reorder them, add stars, import, or use incremental history. Save to retain the enabled state with that archive.
+
+Turning Edit mode off asks for confirmation, saves the current chats, and clears stars, manual ordering and history. The .viewer-state and .viewer-backups folders are removed after a successful save. If you cancel or saving fails, the draft remains available in Edit mode.
+
+
 ## Choose the right action
 
 | Action | What happens |
@@ -25,7 +32,7 @@ History records net changes between successful saves, rather than every keystrok
 | Location | Purpose |
 | --- | --- |
 | Export JSON and attachments | Current saved conversations and media |
-| `.viewer-state/` | History index, backup preference and ordering |
+| `.viewer-state/` | Edit mode, stars, manual ordering and incremental-history index |
 | `.viewer-backups/segments/` | Incremental records needed for restoration |
 | Browser local storage | Language, theme, reading position and last-opened chat |
 

@@ -2,9 +2,11 @@
 
 ## 1. Download the HTML
 
-Download **gpt-notebook.html** from the [repository](https://github.com/chchaoo/gpt-notebook/raw/refs/heads/main/gpt-notebook.html). Save the file, then open it in a recent desktop Chrome or Edge. No installation, account or API key is required.
+Download **gpt-notebook.html** from the [repository](https://github.com/chchaoo/gpt-notebook/releases/latest/download/gpt-notebook.html). Save the file, then open it in a recent desktop Chrome or Edge. No installation, account or API key is required.
 
 ## 2. Open an archive
+
+If you do not have an archive yet, [export your chats from ChatGPT](Export-from-ChatGPT). The illustrated guide covers requesting the export, checking email and downloading the ZIP.
 
 Choose **Open folder** or **Open ZIP**, or drag the archive into the window. Keep the original `conversations.json` / `conversations-*.json` and attachment folders together.
 

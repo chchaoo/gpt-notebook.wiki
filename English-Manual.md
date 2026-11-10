@@ -4,4 +4,4 @@ GPT Notebook opens your ChatGPT exports in a local browser. Read them, edit a dr
 
 ![Reading a fictional sample archive](https://raw.githubusercontent.com/chchaoo/gpt-notebook/main/docs/images/en/reading.png)
 
-All screenshots use the included fictional [sample archive](https://raw.githubusercontent.com/chchaoo/gpt-notebook/main/examples/en/sample-archive.zip).
+The application screenshots use the included fictional [sample archive](https://raw.githubusercontent.com/chchaoo/gpt-notebook/main/examples/en/sample-archive.zip).
